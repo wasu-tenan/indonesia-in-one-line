@@ -1,8 +1,8 @@
 # Indonesia in One Line
 
-[![make.fun](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d/badge.svg?ref=2mmz0hmg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d?ref=2mmz0hmg)
-[![make.fun](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d/badge2.svg?ref=2mmz0hmg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d?ref=2mmz0hmg)
-[![make.fun](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d/badge3.svg?ref=2mmz0hmg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d?ref=2mmz0hmg)
+[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/wasu-tenan/indonesia-in-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/wasu-tenan/indonesia-in-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
 Entry for the [Indonesia in One Line](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d?ref=2mmz0hmg) bounty on make.fun: one line, at most 280 characters, promoting Indonesia to the world — written to make someone who has never been there want to book a flight.
 
